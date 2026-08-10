@@ -5,7 +5,7 @@ import gsap from 'gsap';
 export default function PinScreen({ onUnlock }) {
   const [pin, setPin] = useState('');
   const [error, setError] = useState(false);
-  const correctPin = '111111';
+  const correctPin = '160807';
   const cardRef = useRef(null);
   const dotsRef = useRef([]);
   const lockRef = useRef(null);
@@ -71,9 +71,9 @@ export default function PinScreen({ onUnlock }) {
         <div style={{ display: 'flex', justifyContent: 'center', marginBottom: 18 }}>
           <div ref={lockRef} style={{
             width: 62, height: 62, borderRadius: '50%',
-            background: 'linear-gradient(145deg, #7a9a60, #3b82f6)',
+            background: 'linear-gradient(145deg, #6e3f19, #b8864e)',
             display: 'flex', alignItems: 'center', justifyContent: 'center',
-            boxShadow: '0 8px 28px rgba(59, 130, 246, 0.3)', color: '#fff',
+            boxShadow: '0 8px 28px rgba(110, 63, 25, 0.35)', color: '#fff',
           }}>
             <Lock size={26} strokeWidth={2.3} />
           </div>
@@ -81,16 +81,16 @@ export default function PinScreen({ onUnlock }) {
 
         {/* Title */}
         <h1 style={{
-          fontFamily: 'var(--font-display)', fontSize: '1.75rem', color: 'var(--berry)',
+          fontFamily: 'var(--font-display)', fontSize: '1.75rem', color: '#4a2c1d',
           textAlign: 'center', lineHeight: 1.2, marginBottom: 4,
         }}>
-          Akses Galeri Spesial 🍵✨
+          Akses Galeri Spesial 🤎✨
         </h1>
         <p style={{
-          fontFamily: 'var(--font-cute)', fontSize: '0.82rem', color: '#2563eb',
+          fontFamily: 'var(--font-cute)', fontSize: '0.82rem', color: '#8b5a2b',
           textAlign: 'center', fontWeight: 600, marginBottom: 22, opacity: 0.9,
         }}>
-          Masukkan kode sandi akses 🍵
+          Masukkan kode sandi akses 🤎
         </p>
 
         {/* PIN Dots */}
@@ -102,13 +102,13 @@ export default function PinScreen({ onUnlock }) {
                 width: 38, height: 38, borderRadius: 12,
                 display: 'flex', alignItems: 'center', justifyContent: 'center',
                 background: filled
-                  ? 'linear-gradient(135deg, #7a9a60, #3b82f6)'
+                  ? 'linear-gradient(135deg, #6e3f19, #b8864e)'
                   : 'rgba(255,255,255,0.85)',
-                border: filled ? 'none' : '2px dashed #93c5fd',
-                boxShadow: filled ? '0 4px 16px rgba(59, 130, 246, 0.3)' : 'none',
+                border: filled ? 'none' : '2px dashed #b8864e',
+                boxShadow: filled ? '0 4px 16px rgba(110, 63, 25, 0.35)' : 'none',
                 transition: 'all 0.2s ease',
               }}>
-                {filled && <span style={{ fontSize: '0.9rem' }}>🍃</span>}
+                {filled && <span style={{ fontSize: '0.9rem' }}>🤎</span>}
               </div>
             );
           })}

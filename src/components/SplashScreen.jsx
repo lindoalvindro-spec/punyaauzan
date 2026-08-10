@@ -116,13 +116,13 @@ export default function SplashScreen({ onStart }) {
   };
 
   const sparkleData = [
-    { emoji: '🍵', top: '8%', left: '7%', size: '1.3rem' },
-    { emoji: '🍃', top: '14%', right: '8%', size: '1.2rem' },
-    { emoji: '🎉', top: '26%', left: '5%', size: '1.2rem' },
-    { emoji: '💙', top: '24%', right: '6%', size: '1.1rem' },
-    { emoji: '🌿', bottom: '20%', left: '8%', size: '1.2rem' },
-    { emoji: '💫', bottom: '18%', right: '7%', size: '1.2rem' },
-    { emoji: '🍵', top: '42%', left: '4%', size: '1rem' },
+    { emoji: '🤎', top: '8%', left: '7%', size: '1.3rem' },
+    { emoji: '🧸', top: '14%', right: '8%', size: '1.2rem' },
+    { emoji: '✨', top: '26%', left: '5%', size: '1.2rem' },
+    { emoji: '🥐', top: '24%', right: '6%', size: '1.1rem' },
+    { emoji: '🍂', bottom: '20%', left: '8%', size: '1.2rem' },
+    { emoji: '🤍', bottom: '18%', right: '7%', size: '1.2rem' },
+    { emoji: '🤎', top: '42%', left: '4%', size: '1rem' },
     { emoji: '✨', top: '38%', right: '4%', size: '1.2rem' },
   ];
 
@@ -132,22 +132,22 @@ export default function SplashScreen({ onStart }) {
       display: 'flex', flexDirection: 'column', alignItems: 'center',
       justifyContent: 'center', overflow: 'hidden', padding: '16px 0',
     }}>
-      {/* Background Hero Photo (james 1.jfif) */}
+      {/* Background Hero Photo (acel 2.jpeg) */}
       <img
         ref={photoRef}
-        src="/james 1.jfif"
-        alt="Happy Birthday Sayangku"
+        src="/acel 2.jpeg"
+        alt="Happy Birthday Achel"
         style={{
           position: 'absolute', inset: 0, width: '100%', height: '100%',
           objectFit: 'cover', opacity: 0,
         }}
-        onError={(e) => { e.target.src = '/james 1.jfif'; }}
+        onError={(e) => { e.target.src = '/acel 2.jpeg'; }}
       />
 
       {/* Luxury Dark Gradient Overlay for Maximum Readability */}
       <div ref={overlayRef} style={{
         position: 'absolute', inset: 0, opacity: 0,
-        background: 'radial-gradient(circle at center, rgba(15, 23, 42, 0.65) 0%, rgba(10, 15, 30, 0.9) 70%, rgba(5, 10, 20, 0.98) 100%)',
+        background: 'radial-gradient(circle at center, rgba(43, 24, 16, 0.65) 0%, rgba(28, 14, 8, 0.9) 70%, rgba(15, 8, 4, 0.98) 100%)',
       }} />
 
       {/* Lucu Characters */}
@@ -169,7 +169,7 @@ export default function SplashScreen({ onStart }) {
             position: 'absolute', fontSize: s.size, opacity: 0,
             top: s.top, left: s.left, right: s.right, bottom: s.bottom,
             pointerEvents: 'none', zIndex: 2,
-            filter: 'drop-shadow(0 0 8px rgba(122,154,96,0.7))',
+            filter: 'drop-shadow(0 0 8px rgba(184,134,11,0.7))',
           }}
         >{s.emoji}</span>
       ))}
@@ -180,12 +180,12 @@ export default function SplashScreen({ onStart }) {
         padding: '0 20px', maxWidth: 350, width: '100%',
       }}>
 
-        {/* Floating Sparkling 100 Badge */}
+        {/* Floating Sparkling Badge */}
         <div ref={num20Ref} style={{ opacity: 0, marginBottom: 8, display: 'inline-block' }}>
           <div className="sparkling-20-badge">
             <span className="sparkle-icon-left">✨</span>
-            <span className="sparkling-20-text">21</span>
-            <span className="sparkle-icon-right">🍵</span>
+            <span className="sparkling-20-text">19</span>
+            <span className="sparkle-icon-right">🤎</span>
           </div>
         </div>
 
@@ -193,33 +193,33 @@ export default function SplashScreen({ onStart }) {
         <div ref={badgeRef} style={{
           display: 'inline-flex', alignItems: 'center', gap: 6,
           padding: '6px 16px', borderRadius: 30, marginBottom: 12,
-          background: 'rgba(59, 130, 246, 0.25)', backdropFilter: 'blur(12px)',
-          border: '1px solid rgba(163, 201, 133, 0.6)',
-          boxShadow: '0 4px 16px rgba(0,0,0,0.3)',
+          background: 'rgba(139, 90, 43, 0.35)', backdropFilter: 'blur(12px)',
+          border: '1px solid rgba(218, 165, 32, 0.6)',
+          boxShadow: '0 4px 16px rgba(0,0,0,0.4)',
           opacity: 0,
         }}>
           <Crown size={14} color="var(--gold-accent)" />
           <span className="sparkling-birthday-text">
-            Happy 21st Birthday! 🍵✨
+            Happy 19th Birthday Achel! 🤎✨
           </span>
         </div>
 
         {/* Subtitle */}
         <p ref={line1Ref} style={{
           fontFamily: 'var(--font-cute)', fontSize: '0.78rem', fontWeight: 600,
-          color: 'rgba(224,242,254,0.9)', letterSpacing: '1.8px', textTransform: 'uppercase',
+          color: 'rgba(254,243,199,0.9)', letterSpacing: '1.8px', textTransform: 'uppercase',
           marginBottom: 4, opacity: 0,
         }}>
           Special Exhibition Dedicated To
         </p>
 
-        {/* Main Title: James */}
+        {/* Main Title: Achel */}
         <h1 ref={line2Ref} style={{
           fontFamily: 'var(--font-display)', fontSize: '2.5rem', color: '#fff',
           lineHeight: 1.15, marginBottom: 10, opacity: 0,
-          textShadow: '0 4px 20px rgba(59, 130, 246, 0.7), 0 0 35px rgba(122, 154, 96, 0.5)',
+          textShadow: '0 4px 20px rgba(139, 90, 43, 0.8), 0 0 35px rgba(218, 165, 32, 0.6)',
         }}>
-          James
+          Achel 🤎
         </h1>
 
         {/* Birthday Wish Box & Tagline */}
@@ -227,19 +227,19 @@ export default function SplashScreen({ onStart }) {
           <div className="birthday-greeting-box">
             <p style={{
               fontFamily: 'var(--font-display)', fontSize: '1.25rem',
-              color: '#dcfce7', margin: 0, lineHeight: 1.3,
+              color: '#fef3c7', margin: 0, lineHeight: 1.3,
               textShadow: '0 2px 10px rgba(0,0,0,0.5)',
             }}>
-              "Selamat Ulang Tahun yang ke-21, James" 🍵✨
+              "Selamat Ulang Tahun yang ke-19, Achel" 🤎✨
             </p>
           </div>
 
           <p style={{
             fontFamily: 'var(--font-cute)', fontSize: '0.78rem',
-            color: '#bfdbfe', fontWeight: 600, marginBottom: 20,
+            color: '#fde68a', fontWeight: 600, marginBottom: 20,
             letterSpacing: '0.5px'
           }}>
-            A Special Dedicated Collection of Moments & Memories 🌿✨
+            A Special Dedicated Collection of Moments & Memories 🍂✨
           </p>
         </div>
 
@@ -249,10 +249,10 @@ export default function SplashScreen({ onStart }) {
           onClick={handleStart}
           style={{
             opacity: 0, padding: '14px 32px', borderRadius: 60, border: 'none',
-            background: 'linear-gradient(135deg, #3b82f6 0%, #7a9a60 100%)',
+            background: 'linear-gradient(135deg, #6e3f19 0%, #b8864e 100%)',
             color: '#fff', fontFamily: 'var(--font-cute)', fontSize: '0.92rem',
             fontWeight: 700, cursor: 'pointer', letterSpacing: '0.5px',
-            boxShadow: '0 8px 28px rgba(59, 130, 246, 0.4), 0 0 18px rgba(122, 154, 96, 0.4)',
+            boxShadow: '0 8px 28px rgba(110, 63, 25, 0.4), 0 0 18px rgba(184, 134, 11, 0.4)',
             transition: 'transform 0.2s ease, box-shadow 0.2s ease',
             display: 'inline-flex', alignItems: 'center', gap: 8,
           }}
@@ -260,7 +260,7 @@ export default function SplashScreen({ onStart }) {
           onPointerUp={(e) => { e.currentTarget.style.transform = 'scale(1)'; }}
           onPointerLeave={(e) => { e.currentTarget.style.transform = 'scale(1)'; }}
         >
-          Jelajahi Galeri Ulang Tahun 🍃
+          Jelajahi Galeri Ulang Tahun 🤎
         </button>
 
       </div>

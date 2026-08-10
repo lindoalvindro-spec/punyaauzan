@@ -2,7 +2,7 @@ import React, { useState, useRef, useEffect } from 'react';
 import { Heart, ArrowRight, Sparkles, Quote } from 'lucide-react';
 import gsap from 'gsap';
 
-// ─── 💌 Tab 1: Surat Content (High-End Romantic Birthday Letter) ───
+// ─── 💌 Tab 1: Surat Content ───
 function LetterTab() {
   const containerRef = useRef(null);
   const itemsRef = useRef([]);
@@ -22,29 +22,28 @@ function LetterTab() {
 
   return (
     <div ref={containerRef} style={{
-      background: 'linear-gradient(170deg, #ffffff 0%, #f0f9ff 50%, #ecf8e5 100%)',
+      background: 'linear-gradient(170deg, #ffffff 0%, #fdfbf7 50%, #f4ebe1 100%)',
       padding: '24px 20px', borderRadius: 24,
-      border: '1.5px solid rgba(122,154,96,0.35)', lineHeight: 1.85,
+      border: '1.5px solid rgba(139,90,43,0.35)', lineHeight: 1.85,
       fontFamily: 'var(--font-body)', fontSize: '0.88rem', color: 'var(--berry)',
       maxHeight: '52vh', overflowY: 'auto',
-      boxShadow: '0 12px 36px rgba(15,23,42,0.08), inset 0 0 25px rgba(255,255,255,0.9)',
+      boxShadow: '0 12px 36px rgba(43,24,16,0.1), inset 0 0 25px rgba(255,255,255,0.9)',
       position: 'relative',
     }}>
-      {/* Tilted Polaroid Photo with Decorative Tape */}
+      {/* Tilted Polaroid Photo (acel 17.jpeg) */}
       <div ref={(el) => itemsRef.current.push(el)} style={{
         float: 'right', width: 98, height: 98, marginLeft: 14, marginBottom: 10,
         borderRadius: 18, overflow: 'hidden', border: '4px solid #ffffff',
-        boxShadow: '0 10px 28px rgba(15,23,42,0.18)',
+        boxShadow: '0 10px 28px rgba(43,24,16,0.2)',
         transform: 'rotate(4deg)', position: 'relative',
       }}>
-        {/* Subtle Washi Tape Ornament */}
         <div style={{
           position: 'absolute', top: -6, left: '50%', transform: 'translateX(-50%)',
-          width: 36, height: 12, background: 'rgba(122,154,96,0.4)',
+          width: 36, height: 12, background: 'rgba(184,134,11,0.4)',
           borderRadius: 2, backdropFilter: 'blur(4px)', zIndex: 10
         }} />
-        <img src="/james 5.jfif" alt="James" style={{ width: '100%', height: '100%', objectFit: 'cover' }}
-          onError={(e) => { e.target.src = '/james 5.jfif'; }} />
+        <img src="/acel 17.jpeg" alt="Achel" style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+          onError={(e) => { e.target.src = '/acel 17.jpeg'; }} />
       </div>
 
       {/* Opening Badge Header */}
@@ -52,78 +51,67 @@ function LetterTab() {
         <div style={{
           display: 'inline-flex', alignItems: 'center', gap: 6,
           padding: '4px 14px', borderRadius: 20,
-          background: 'linear-gradient(135deg, rgba(59,130,246,0.15), rgba(163,201,133,0.25))',
-          border: '1px solid rgba(96,165,250,0.3)', marginBottom: 8
+          background: 'linear-gradient(135deg, rgba(139,90,43,0.15), rgba(184,134,11,0.25))',
+          border: '1px solid rgba(184,134,11,0.3)', marginBottom: 8
         }}>
-          <Sparkles size={13} color="#2563eb" />
-          <span style={{ fontFamily: 'var(--font-cute)', fontSize: '0.8rem', fontWeight: 700, color: '#1e40af', letterSpacing: '0.5px' }}>
-            HAPPY 21ST BIRTHDAY, JAMES 🍵✨
+          <Sparkles size={13} color="#8b5a2b" />
+          <span style={{ fontFamily: 'var(--font-cute)', fontSize: '0.8rem', fontWeight: 700, color: '#4a2c1d', letterSpacing: '0.5px' }}>
+            HAPPY BIRTHDAY ACHEL 🤎✨
           </span>
         </div>
 
-        {/* Romantic Cursive Salutation */}
         <h3 style={{
-          fontFamily: 'var(--font-display)', fontSize: '1.65rem', color: '#1e40af',
+          fontFamily: 'var(--font-display)', fontSize: '1.65rem', color: '#4a2c1d',
           lineHeight: 1.2, margin: '4px 0 10px 0'
         }}>
-          Dearest James,
+          Dearest Achel,
         </h3>
       </div>
 
-      {/* Paragraph 1 */}
-      <p ref={(el) => itemsRef.current.push(el)} style={{ marginBottom: 14, fontWeight: 500, letterSpacing: '0.2px' }}>
-        Selamat ulang tahun yang ke-21, James. Semoga setiap langkahmu senantiasa dipenuhi keberkahan, kesehatan, dan kelancaran dalam meraih setiap impian baikmu.
+      {/* Main Letter Text */}
+      <p ref={(el) => itemsRef.current.push(el)} style={{ marginBottom: 14, fontWeight: 500, letterSpacing: '0.2px', color: '#2b1810' }}>
+        ciee cieee adaa yangg bdayyy niichhh sksnsnsnsnsnsjjsj,haappy birthday maaii beiibiiikuu tersayangg ,wahhh first time ngerayaain level up bebiii xixixiiixiiii sebagaii pacal achell xixixiii,sehatt selaluu yaaa sayangkuu cintakuu makasii yaa sayangg udaa ngebikin hari cacaa berwarnaa bahagiaaa senangg happyyy xixixixixiiii i likeee thattt cacaa beruntung bangett bisaa menjadi bagian perjalanan achell saat inii thatss makee im always happyyyy,semogaa dengann bertambahh naaa umurr achell membuat achell semakin baik,makin sayang amaa cacaa,makin cintaa xixixixii semogaa kitaa memilikii ribuan cara untuk saling cintaa yaa sayangkuu,i lovee uuu moreee n moreee n moreeee n moreee rachell azzahara salfetri🤍
       </p>
 
-      {/* Paragraph 2 */}
-      <p ref={(el) => itemsRef.current.push(el)} style={{ marginBottom: 16, fontWeight: 500 }}>
-        Terima kasih telah menjadi pribadi yang hangat dan luar biasa. Bersyukur bisa mengenalmu dan menjadi bagian dari perjalanan yang berharga ini.
-      </p>
-
-      {/* 🌟 Romantic Quote Highlight Box */}
+      {/* Quote Highlight Box */}
       <div ref={(el) => itemsRef.current.push(el)} style={{
         margin: '18px 0',
         padding: '16px 18px',
         borderRadius: 20,
-        background: 'linear-gradient(135deg, rgba(240, 249, 255, 0.95) 0%, rgba(236, 248, 229, 0.95) 100%)',
-        border: '1.5px solid rgba(96, 165, 250, 0.4)',
-        boxShadow: '0 8px 24px rgba(59,130,246,0.08), inset 0 0 15px rgba(255,255,255,0.8)',
+        background: 'linear-gradient(135deg, rgba(253, 251, 247, 0.95) 0%, rgba(244, 235, 225, 0.95) 100%)',
+        border: '1.5px solid rgba(184, 134, 11, 0.4)',
+        boxShadow: '0 8px 24px rgba(139,90,43,0.1), inset 0 0 15px rgba(255,255,255,0.8)',
         position: 'relative',
         overflow: 'hidden',
       }}>
         <div style={{ display: 'flex', gap: 10, alignItems: 'flex-start' }}>
-          <Quote size={22} color="#2563eb" style={{ transform: 'rotate(180deg)', flexShrink: 0, marginTop: 2, opacity: 0.85 }} />
+          <Quote size={22} color="#8b5a2b" style={{ transform: 'rotate(180deg)', flexShrink: 0, marginTop: 2, opacity: 0.85 }} />
           <p style={{
             fontFamily: 'var(--font-body)',
             fontSize: '0.86rem',
             fontStyle: 'italic',
-            color: 'var(--berry)',
+            color: '#4a2c1d',
             lineHeight: 1.75,
             fontWeight: 600,
           }}>
-            "Setiap momen dan kenangan yang tercipta bersamamu selalu menjadi bagian berharga dalam perjalanan ini. Terima kasih telah hadir dan memberi banyak arti."
+            "semogaa kitaa memilikii ribuan cara untuk saling cintaa yaa sayangkuu, i lovee uuu moreee n moreee n moreeee n moreee rachell azzahara salfetri🤍"
           </p>
         </div>
       </div>
 
-      {/* Paragraph 3 */}
-      <p ref={(el) => itemsRef.current.push(el)} style={{ marginBottom: 14, fontWeight: 500 }}>
-        Selamat bertambah usia. Semoga di usiamu yang baru ini, kamu senantiasa dikelilingi oleh kebahagiaan, kedamaian, dan orang-orang yang tulus menyayangimu.
-      </p>
-
       {/* Handwritten Sign-Off Card */}
       <div ref={(el) => itemsRef.current.push(el)} style={{
         marginTop: 22, padding: '16px 18px',
-        background: 'linear-gradient(135deg, #ffffff 0%, #eff6ff 50%, #ecf8e5 100%)',
-        borderRadius: 20, border: '1.5px solid rgba(122,154,96,0.35)',
-        textAlign: 'center', boxShadow: '0 6px 20px rgba(15,23,42,0.06)',
+        background: 'linear-gradient(135deg, #ffffff 0%, #fdfbf7 50%, #eeded1 100%)',
+        borderRadius: 20, border: '1.5px solid rgba(139,90,43,0.35)',
+        textAlign: 'center', boxShadow: '0 6px 20px rgba(43,24,16,0.08)',
         clear: 'both',
       }}>
         <p style={{
-          fontFamily: 'var(--font-display)', fontSize: '1.35rem', color: '#1e40af',
+          fontFamily: 'var(--font-display)', fontSize: '1.35rem', color: '#4a2c1d',
           lineHeight: 1.35, margin: 0, fontWeight: 700
         }}>
-          Selamat Ulang Tahun yang ke-21, James 🍵✨
+          Happy Birthday Rachell Azzahara Salfetri 🤍✨
         </p>
       </div>
     </div>
@@ -143,55 +131,36 @@ function ImpianTab() {
     );
     tl.fromTo(itemsRef.current.filter(Boolean),
       { opacity: 0, y: 25, scale: 0.95 },
-      { opacity: 1, y: 0, scale: 1, stagger: 0.14, duration: 0.55, ease: 'back.out(1.4)' },
+      { opacity: 1, y: 0, scale: 1, stagger: 0.1, duration: 0.45, ease: 'back.out(1.4)' },
       "-=0.25"
     );
   }, []);
 
   const dreams = [
-    {
-      icon: '✈️',
-      badge: 'DREAM 01',
-      title: 'Closing The Distance',
-      text: 'Bisa segera ketemu, ngobrol langsung tanpa terhalang layar HP, dan jalan-jalan bareng menghabiskan waktu tanpa perlu buru-buru bilang pamit.',
-      gradient: 'linear-gradient(135deg, rgba(96,165,250,0.2), rgba(163,201,133,0.3))',
-    },
-    {
-      icon: '🌟',
-      badge: 'DREAM 02',
-      title: 'Endless Support From Afar',
-      text: 'Meskipun jauh, aku bakal selalu ada buat dengerin cerita kamu, dukung setiap langkah, impian, dan karir James. You will never walk alone.',
-      gradient: 'linear-gradient(135deg, rgba(59,130,246,0.2), rgba(220,252,231,0.4))',
-    },
-    {
-      icon: '📸',
-      badge: 'DREAM 03',
-      title: 'Creating Real Memories',
-      text: 'Bikin momen-momen manis baru di dunia nyata, foto bareng tanpa dipisah sinyal, dan merayakan ultah selanjutnya berdampingan.',
-      gradient: 'linear-gradient(135deg, rgba(122,154,96,0.2), rgba(224,242,254,0.4))',
-    },
-    {
-      icon: '💍',
-      badge: 'DREAM 04',
-      title: 'Building Our Forever',
-      text: 'Merawat komitmen, kehangatan, dan rasa percaya ini dengan kuat sampai waktu membawa kita pada masa depan yang indah bersama.',
-      gradient: 'linear-gradient(135deg, rgba(59,130,246,0.2), rgba(163,201,133,0.35))',
-    },
+    { icon: '✨', title: 'Impian 01', text: 'semogaa citaa citaa achell terwujudd yaa sayangkuu aaminn' },
+    { icon: '🌟', title: 'Impian 02', text: 'semogaa harii harii achell dikelikingii pipell pipell baaikk aaminnn' },
+    { icon: '💪🏻', title: 'Impian 03', text: 'semogaaa achell diberikan kesehatan kekuatannn aaaminnn' },
+    { icon: '💖', title: 'Impian 04', text: 'semogaa achell selalu mencintaii cacaa aaminnn sjjsjsjsnsjsjsjjsjs' },
+    { icon: '🌱', title: 'Impian 05', text: 'semogaa achell menjadii pribadii yang makinn baikk aaaminnn' },
+    { icon: '🎓', title: 'Impian 06', text: 'terwujudd nyaa mamaapapaenjinerr aaaminnn' },
+    { icon: '🥰', title: 'Impian 07', text: 'acheell bahagiaa selaluu aaaminnn' },
+    { icon: '🤍', title: 'Impian 08', text: 'involve me in every episode of your story, beiibiii i loveee uuu soo muchh sayaangggg🤍🤍' },
   ];
 
   return (
     <div ref={containerRef} style={{
-      background: 'linear-gradient(150deg, #ffffff 0%, #f0f9ff 50%, #ecf8e5 100%)',
-      borderRadius: 22, border: '1.5px solid rgba(122,154,96,0.3)',
-      padding: '22px 18px', display: 'flex', flexDirection: 'column', gap: 14,
-      boxShadow: '0 10px 32px rgba(15,23,42,0.08), inset 0 0 20px rgba(255,255,255,0.7)',
+      background: 'linear-gradient(150deg, #ffffff 0%, #fdfbf7 50%, #eeded1 100%)',
+      borderRadius: 22, border: '1.5px solid rgba(139,90,43,0.3)',
+      padding: '20px 16px', display: 'flex', flexDirection: 'column', gap: 12,
+      maxHeight: '52vh', overflowY: 'auto',
+      boxShadow: '0 10px 32px rgba(43,24,16,0.08), inset 0 0 20px rgba(255,255,255,0.7)',
     }}>
       <div style={{ textAlign: 'center', marginBottom: 4 }}>
-        <Sparkles size={20} color="#4a6b34" style={{ marginBottom: 4 }} />
+        <Sparkles size={20} color="#8b5a2b" style={{ marginBottom: 4 }} />
         <h4 style={{
-          fontFamily: 'var(--font-display)', fontSize: '1.4rem', color: '#1e40af',
+          fontFamily: 'var(--font-display)', fontSize: '1.4rem', color: '#4a2c1d',
           lineHeight: 1.2
-        }}>Harapan & Masa Depan 🌿</h4>
+        }}>Harapan & Impian 🤎</h4>
       </div>
 
       {dreams.map((item, i) => (
@@ -200,46 +169,32 @@ function ImpianTab() {
           ref={(el) => (itemsRef.current[i] = el)}
           style={{
             background: '#ffffff',
-            borderRadius: 18,
-            padding: '16px 16px',
-            border: '1.5px solid rgba(96,165,250,0.25)',
-            boxShadow: '0 4px 18px rgba(15,23,42,0.06)',
-            position: 'relative',
-            overflow: 'hidden',
-            transition: 'transform 0.2s ease',
-            cursor: 'pointer',
+            borderRadius: 16,
+            padding: '12px 14px',
+            border: '1.5px solid rgba(184,134,11,0.25)',
+            boxShadow: '0 4px 14px rgba(43,24,16,0.06)',
+            display: 'flex', gap: 12, alignItems: 'center',
           }}
-          onPointerDown={(e) => { e.currentTarget.style.transform = 'scale(0.97)'; }}
-          onPointerUp={(e) => { e.currentTarget.style.transform = 'scale(1)'; }}
-          onPointerLeave={(e) => { e.currentTarget.style.transform = 'scale(1)'; }}
         >
-          <div style={{ display: 'flex', gap: 14, alignItems: 'flex-start' }}>
-            <div style={{
-              width: 44, height: 44, flexShrink: 0, borderRadius: 14,
-              background: item.gradient,
-              display: 'flex', alignItems: 'center', justifyContent: 'center',
-              border: '1px solid rgba(122,154,96,0.3)', fontSize: '1.3rem',
-              boxShadow: '0 4px 12px rgba(15,23,42,0.08)'
-            }}>
-              {item.icon}
-            </div>
+          <div style={{
+            width: 38, height: 38, flexShrink: 0, borderRadius: 12,
+            background: 'linear-gradient(135deg, rgba(139,90,43,0.2), rgba(218,165,32,0.3))',
+            display: 'flex', alignItems: 'center', justifyContent: 'center',
+            border: '1px solid rgba(139,90,43,0.3)', fontSize: '1.1rem',
+          }}>
+            {item.icon}
+          </div>
 
-            <div style={{ flex: 1 }}>
-              <div style={{
-                fontSize: '0.62rem', fontWeight: 800, textTransform: 'uppercase',
-                letterSpacing: 1.2, color: '#2563eb', opacity: 0.85,
-                marginBottom: 2
-              }}>
-                {item.badge}
-              </div>
-              <h4 style={{
-                fontFamily: 'var(--font-display)', color: 'var(--berry)',
-                fontSize: '1.2rem', marginBottom: 4, lineHeight: 1.25,
-              }}>{item.title}</h4>
-              <p style={{ fontSize: '0.79rem', color: 'var(--berry-light)', lineHeight: 1.55, fontWeight: 400 }}>
-                {item.text}
-              </p>
+          <div style={{ flex: 1 }}>
+            <div style={{
+              fontSize: '0.62rem', fontWeight: 800, textTransform: 'uppercase',
+              letterSpacing: 1.2, color: '#8b5a2b', opacity: 0.9, marginBottom: 2
+            }}>
+              {item.title}
             </div>
+            <p style={{ fontSize: '0.82rem', color: '#2b1810', lineHeight: 1.5, fontWeight: 600 }}>
+              {item.text}
+            </p>
           </div>
         </div>
       ))}
@@ -260,48 +215,49 @@ function WishesTab() {
     );
     tl.fromTo(itemsRef.current.filter(Boolean),
       { opacity: 0, x: -15 },
-      { opacity: 1, x: 0, stagger: 0.15, duration: 0.5, ease: 'power2.out' },
+      { opacity: 1, x: 0, stagger: 0.12, duration: 0.45, ease: 'power2.out' },
       "-=0.2"
     );
   }, []);
 
+  const wishes = [
+    'semogaa cacaa masii menjadii partner perjalanan hidup achell terusss',
+    'semogaa hubungann kitaa makinn eratt n tidaak adaa yang bisaa menjauhkan kita selain jarak sjsbsbsbnsjd',
+    'semogaa achell selaluu bahagiaa saat bersamaa cacaaa',
+    'semogaa achell mencintaii cacaa selamaa lamaa lamaaa lamaa laamaanyaaa aaaminnn i wsihh zksjsjnsjsjsjsjs'
+  ];
+
   return (
     <div ref={containerRef} style={{
-      background: 'linear-gradient(145deg, #ffffff 0%, #f0f9ff 50%, #ecf8e5 100%)',
-      padding: '24px 20px', borderRadius: 20,
-      border: '1.5px solid rgba(96,165,250,0.3)',
-      boxShadow: '0 8px 32px rgba(15,23,42,0.08), inset 0 0 20px rgba(255,255,255,0.7)',
+      background: 'linear-gradient(145deg, #ffffff 0%, #fdfbf7 50%, #eeded1 100%)',
+      padding: '22px 18px', borderRadius: 20,
+      border: '1.5px solid rgba(184,134,11,0.3)',
+      boxShadow: '0 8px 32px rgba(43,24,16,0.08), inset 0 0 20px rgba(255,255,255,0.7)',
     }}>
-      <div style={{ textAlign: 'center', marginBottom: 20 }}>
-        <Sparkles size={20} color="#3b82f6" style={{ marginBottom: 6 }} />
+      <div style={{ textAlign: 'center', marginBottom: 18 }}>
+        <Sparkles size={20} color="#8b5a2b" style={{ marginBottom: 6 }} />
         <h4 style={{
-          fontFamily: 'var(--font-display)', fontSize: '1.4rem', color: '#1e40af',
+          fontFamily: 'var(--font-display)', fontSize: '1.4rem', color: '#4a2c1d',
           lineHeight: 1.2
-        }}>Birthday Wishes & Prayers ✨</h4>
+        }}>Doa Tulus Untuk Achel 🤲🏻🤍</h4>
       </div>
 
-      <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
-        {[
-          <span>Semoga di usiamu yang ke-21 ini, James selalu diberikan kesehatan, kelancaran rezeki, dan perlindungan di mana pun kamu berada. 🤲🏻💖</span>,
-          <span>May your days be filled with endless joy and peace, and may the distance never fade that sweet, beautiful smile of yours! ✨</span>,
-          <span>Semoga rasa rindu di antara kita selalu jadi penguat ikatan cinta dan kedewasaan hubungan kita setiap harinya. 🌸</span>,
-          <span>May all your dreams, ambitions, and wishes at 21 come true beautifully, one by one. 🥂</span>,
-          <span>Terima kasih udah bertahan dan selalu memperjuangkan hubungan LDR ini bareng aku. Happy 21st Birthday, my love! 🎂🎁💝</span>
-        ].map((item, i) => (
+      <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+        {wishes.map((item, i) => (
           <div key={i} ref={(el) => itemsRef.current.push(el)} style={{
             display: 'flex', gap: 12, alignItems: 'flex-start',
-            padding: '10px 14px', background: '#fff', borderRadius: 12,
+            padding: '12px 14px', background: '#fff', borderRadius: 14,
             boxShadow: '0 2px 10px rgba(0,0,0,0.04)',
-            border: '1px solid rgba(122,154,96,0.2)'
+            border: '1px solid rgba(139,90,43,0.25)'
           }}>
             <div style={{
-              width: 24, height: 24, borderRadius: '50%', flexShrink: 0,
-              background: 'linear-gradient(135deg, #7a9a60, #3b82f6)',
+              width: 26, height: 26, borderRadius: '50%', flexShrink: 0,
+              background: 'linear-gradient(135deg, #6e3f19, #b8864e)',
               color: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center',
               fontSize: '0.75rem', fontWeight: 700, fontFamily: 'var(--font-display)',
-              marginTop: 2
+              marginTop: 1
             }}>{i + 1}</div>
-            <p style={{ fontSize: '0.8rem', color: 'var(--berry)', lineHeight: 1.5, flex: 1 }}>
+            <p style={{ fontSize: '0.82rem', color: '#2b1810', lineHeight: 1.55, flex: 1, fontWeight: 600 }}>
               {item}
             </p>
           </div>
@@ -346,7 +302,7 @@ export default function LoveLetter({ onNext }) {
 
   const tabs = [
     { id: 'letter', label: '💌 Surat' },
-    { id: 'reasons', label: '🌿 Harapan' },
+    { id: 'reasons', label: '🌿 Impian' },
     { id: 'wishes', label: '✨ Doa' },
   ];
 
@@ -357,25 +313,25 @@ export default function LoveLetter({ onNext }) {
         <div ref={envelopeRef} onClick={open} className="glass" style={{
           width: '100%', maxWidth: '350px', padding: '42px 24px', textAlign: 'center',
           cursor: 'pointer', opacity: 0, position: 'relative',
-          background: 'linear-gradient(160deg, #f0f9ff 0%, #ecf8e5 100%)',
+          background: 'linear-gradient(160deg, #fdfbf7 0%, #eeded1 100%)',
           border: '1.5px solid var(--glass-border)',
-          boxShadow: '0 16px 48px rgba(15,23,42,0.15)',
+          boxShadow: '0 16px 48px rgba(43,24,16,0.18)',
         }}>
           {/* Stamp */}
           <div style={{
             position: 'absolute', top: 14, right: 14, width: 38, height: 44,
-            border: '2px dashed #7a9a60', borderRadius: 6,
+            border: '2px dashed #b8864e', borderRadius: 6,
             display: 'flex', alignItems: 'center', justifyContent: 'center',
             fontSize: '1.2rem', opacity: 0.85,
-          }}>🍵</div>
+          }}>🤎</div>
 
           {/* Wax Seal */}
           <div ref={sealRef} className="anim-breathe" style={{
             width: 70, height: 70, borderRadius: '50%', margin: '0 auto 22px',
-            background: 'radial-gradient(circle at 40% 35%, #a3c985 0%, #4a6b34 100%)',
+            background: 'radial-gradient(circle at 40% 35%, #b8864e 0%, #4a2c1d 100%)',
             display: 'flex', alignItems: 'center', justifyContent: 'center',
-            boxShadow: '0 6px 24px rgba(74,107,52,0.45), inset 0 -2px 6px rgba(0,0,0,0.2)',
-            border: '3px solid rgba(220,252,231,0.8)',
+            boxShadow: '0 6px 24px rgba(74,44,29,0.45), inset 0 -2px 6px rgba(0,0,0,0.2)',
+            border: '3px solid rgba(254,243,199,0.8)',
           }}>
             <Heart size={30} fill="#fff" color="#fff" style={{ filter: 'drop-shadow(0 1px 3px rgba(0,0,0,0.2))' }} />
           </div>
@@ -384,14 +340,14 @@ export default function LoveLetter({ onNext }) {
             fontFamily: 'var(--font-display)', fontSize: '1.85rem', color: 'var(--berry)', marginBottom: 6,
           }}>Surat Ulang Tahun</h2>
           <p style={{
-            fontFamily: 'var(--font-cute)', fontSize: '0.84rem', color: '#2563eb', fontWeight: 600,
-          }}>Untuk James 🍵✨</p>
+            fontFamily: 'var(--font-cute)', fontSize: '0.84rem', color: '#8b5a2b', fontWeight: 600,
+          }}>Untuk Achel 🤎✨</p>
 
           <div style={{
             marginTop: 24, fontSize: '0.75rem', fontWeight: 700,
-            background: 'rgba(122,154,96,0.15)', color: '#4a6b34',
+            background: 'rgba(139,90,43,0.15)', color: '#4a2c1d',
             padding: '8px 18px', borderRadius: 20, display: 'inline-block',
-            border: '1.5px solid rgba(122,154,96,0.3)',
+            border: '1.5px solid rgba(139,90,43,0.3)',
           }}>
             Ketuk untuk membuka surat
           </div>
@@ -402,31 +358,31 @@ export default function LoveLetter({ onNext }) {
       {opened && (
         <div ref={letterRef} className="glass" style={{
           width: '100%', maxWidth: '380px', padding: '26px 20px', opacity: 0,
-          background: 'linear-gradient(180deg, #ffffff 0%, #f0f9ff 50%, #ecf8e5 100%)',
-          border: '1.5px solid rgba(96,165,250,0.35)',
-          boxShadow: '0 16px 48px rgba(15,23,42,0.15)',
+          background: 'linear-gradient(180deg, #ffffff 0%, #fdfbf7 50%, #eeded1 100%)',
+          border: '1.5px solid rgba(184,134,11,0.35)',
+          boxShadow: '0 16px 48px rgba(43,24,16,0.18)',
         }}>
           {/* Header */}
           <div style={{ textAlign: 'center', marginBottom: 18 }}>
             <h1 style={{
-              fontFamily: 'var(--font-display)', fontSize: '1.85rem', color: '#1e40af',
+              fontFamily: 'var(--font-display)', fontSize: '1.85rem', color: '#4a2c1d',
               lineHeight: 1.15, marginBottom: 4,
-            }}>Happy Birthday, James! 🎂✨</h1>
+            }}>Happy Birthday, Achel! 🎂✨</h1>
             <p style={{
-              fontFamily: 'var(--font-cute)', fontSize: '0.78rem', color: '#4a6b34', fontWeight: 600,
-            }}>Pesan hangat dan doa terbaik di usiamu yang ke-21 🌿</p>
+              fontFamily: 'var(--font-cute)', fontSize: '0.78rem', color: '#8b5a2b', fontWeight: 600,
+            }}>Pesan hangat dan doa terbaik dari Caca 🤎✨</p>
           </div>
 
           {/* Navigation */}
           <div style={{
-            display: 'flex', background: 'rgba(224,242,254,0.7)', padding: 3,
-            borderRadius: 14, marginBottom: 16, gap: 2, border: '1px solid rgba(96,165,250,0.3)',
+            display: 'flex', background: 'rgba(238,222,209,0.7)', padding: 3,
+            borderRadius: 14, marginBottom: 16, gap: 2, border: '1px solid rgba(184,134,11,0.3)',
           }}>
             {tabs.map((t) => (
               <button key={t.id} onClick={() => setTab(t.id)} style={{
                 flex: 1, padding: '9px 4px', borderRadius: 11, border: 'none',
-                background: tab === t.id ? 'linear-gradient(135deg, #7a9a60, #3b82f6)' : 'transparent',
-                color: tab === t.id ? '#fff' : '#334155',
+                background: tab === t.id ? 'linear-gradient(135deg, #6e3f19, #b8864e)' : 'transparent',
+                color: tab === t.id ? '#fff' : '#4a2c1d',
                 fontFamily: 'var(--font-cute)', fontSize: '0.74rem', fontWeight: 700,
                 cursor: 'pointer', transition: 'all 0.2s ease',
               }}>{t.label}</button>

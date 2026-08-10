@@ -10,7 +10,7 @@ import MemoryGallery from './components/MemoryGallery';
 import BirthdayWishCard from './components/BirthdayWishCard';
 import SpotifyPlayer from './components/SpotifyPlayer';
 
-const MATCHA_BLUE_EMOJIS = ['🍵', '🌿', '🍃', '💙', '✨', '🍵', '🌱', '🧋', '☘️'];
+const MATCHA_BLUE_EMOJIS = ['🤎', '🧸', '☕', '✨', '🥐', '🍂', '🍫', '🤍', '🍯'];
 
 function FloatingHearts() {
   const hearts = Array.from({ length: 14 }, (_, i) => ({

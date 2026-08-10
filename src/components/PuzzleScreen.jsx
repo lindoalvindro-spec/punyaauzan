@@ -155,7 +155,7 @@ export default function PuzzleScreen({ onComplete }) {
                   <div style={{
                     width: '300%', height: '300%', position: 'absolute', 
                     top: `${-srcRow * 100}%`, left: `${-srcCol * 100}%`,
-                    backgroundImage: 'url(/james%203.jfif)', backgroundSize: 'cover',
+                    backgroundImage: 'url("/acel 1.jpeg")', backgroundSize: 'cover',
                     backgroundPosition: 'center',
                   }} />
                 )}
@@ -183,13 +183,13 @@ export default function PuzzleScreen({ onComplete }) {
             }}>
               <div style={{
                 width: '85%', aspectRatio: '1', borderRadius: 16, overflow: 'hidden',
-                boxShadow: '0 12px 32px rgba(212,69,108,0.25)', marginBottom: 16
+                boxShadow: '0 12px 32px rgba(139,90,43,0.35)', marginBottom: 16
               }}>
-                <img src="/james 3.jfif" alt="Preview" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+                <img src="/acel 1.jpeg" alt="Preview" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
               </div>
               <span style={{ 
                 color: 'var(--pink-deep)', fontSize: '0.75rem', fontWeight: 700,
-                textTransform: 'uppercase', letterSpacing: 1, background: 'rgba(212,69,108,0.08)',
+                textTransform: 'uppercase', letterSpacing: 1, background: 'rgba(139,90,43,0.12)',
                 padding: '8px 16px', borderRadius: 20
               }}>Ketuk untuk menutup</span>
             </div>

@@ -61,9 +61,9 @@ export default function BirthdayWishCard({ onNext, onRestart }) {
         }}>
           {/* Inner Invitation Border */}
           <div style={{
-            border: '1px solid rgba(122,154,96,0.3)', borderRadius: 20,
+            border: '1px solid rgba(139,90,43,0.3)', borderRadius: 20,
             padding: '36px 22px', textAlign: 'center', position: 'relative', overflow: 'hidden',
-            background: 'radial-gradient(circle at top, #ffffff 0%, #f0f9ff 50%, #ecf8e5 100%)'
+            background: 'radial-gradient(circle at top, #ffffff 0%, #fdfbf7 50%, #eeded1 100%)'
           }}>
 
             {/* Cute Cat Decor Sticker (Top Left Corner) */}
@@ -73,20 +73,20 @@ export default function BirthdayWishCard({ onNext, onRestart }) {
               filter: 'drop-shadow(0 4px 8px rgba(0,0,0,0.1))'
             }} onError={(e) => e.target.style.display = 'none'} />
 
-            {/* Pink Hearts Cluster (Top Right Corner) */}
+            {/* Hearts Cluster (Top Right Corner) */}
             <img src="/gambar 13 no bg 1.png" alt="Hearts" className="reveal-el" style={{
               position: 'absolute', top: 10, right: 10, width: 75,
               opacity: 0.9, pointerEvents: 'none', zIndex: 10,
-              filter: 'drop-shadow(0 4px 8px rgba(59,130,246,0.2))'
+              filter: 'drop-shadow(0 4px 8px rgba(139,90,43,0.2))'
             }} onError={(e) => e.target.style.display = 'none'} />
 
             {/* Top Crown & Sparkles Decoration */}
             <div className="reveal-el" style={{ marginBottom: 14, display: 'flex', justifyContent: 'center' }}>
               <div style={{
-                width: 44, height: 44, borderRadius: '50%', background: 'rgba(122,154,96,0.15)',
-                display: 'flex', alignItems: 'center', justifyContent: 'center', border: '1px solid rgba(122,154,96,0.3)'
+                width: 44, height: 44, borderRadius: '50%', background: 'rgba(139,90,43,0.15)',
+                display: 'flex', alignItems: 'center', justifyContent: 'center', border: '1px solid rgba(139,90,43,0.3)'
               }}>
-                <Crown size={22} color="#4a6b34" />
+                <Crown size={22} color="#8b5a2b" />
               </div>
             </div>
 
@@ -97,68 +97,67 @@ export default function BirthdayWishCard({ onNext, onRestart }) {
               {/* Left Butterflies Cluster */}
               <img src="/gambar 12 no bg.png" alt="Left Butterflies" className="float-el" style={{
                 position: 'absolute', top: 25, left: -35, width: 60,
-                zIndex: 5, pointerEvents: 'none', filter: 'drop-shadow(0 4px 10px rgba(59,130,246,0.3))'
+                zIndex: 5, pointerEvents: 'none', filter: 'drop-shadow(0 4px 10px rgba(139,90,43,0.3))'
               }} onError={(e) => e.target.style.display = 'none'} />
 
               {/* Right Butterflies Cluster */}
               <img src="/gambar 12 no bg.png" alt="Right Butterflies" className="float-el" style={{
                 position: 'absolute', top: 80, right: -45, width: 55,
                 zIndex: 5, pointerEvents: 'none', transform: 'scaleX(-1)',
-                filter: 'drop-shadow(0 4px 10px rgba(59,130,246,0.3))'
+                filter: 'drop-shadow(0 4px 10px rgba(139,90,43,0.3))'
               }} onError={(e) => e.target.style.display = 'none'} />
 
               <div style={{
                 width: 150, height: 150, borderRadius: '50%',
                 overflow: 'hidden', border: '4px solid #fff',
-                boxShadow: '0 12px 32px rgba(59,130,246,0.25)',
+                boxShadow: '0 12px 32px rgba(139,90,43,0.3)',
                 position: 'relative', zIndex: 1
               }}>
-                <img src="/james 1.jfif" alt="James" style={{
+                <img src="/acel 10.jpeg" alt="Achel" style={{
                   width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center center'
-                }} onError={(e) => { e.target.src = '/james 1.jfif'; }} />
+                }} onError={(e) => { e.target.src = '/acel 10.jpeg'; }} />
               </div>
             </div>
 
             {/* Typography */}
             <h3 className="reveal-el" style={{
-              fontFamily: 'var(--font-cute)', fontSize: '0.8rem', color: '#4a6b34',
+              fontFamily: 'var(--font-cute)', fontSize: '0.8rem', color: '#8b5a2b',
               letterSpacing: 2.5, textTransform: 'uppercase', marginBottom: 4, fontWeight: 700
             }}>
-              Kartu Ucapan Ulang Tahun 🍵✨
+              Kartu Ucapan Ulang Tahun 🤎✨
             </h3>
             
             <div className="reveal-el" style={{ textAlign: 'center', marginBottom: 18 }}>
               <h1 style={{
-                fontFamily: 'var(--font-display)', fontSize: '2.5rem', color: '#1e40af',
+                fontFamily: 'var(--font-display)', fontSize: '2.5rem', color: '#4a2c1d',
                 lineHeight: 1, margin: 0
               }}>
-                James 🍵✨
+                Achel 🤎✨
               </h1>
             </div>
 
             {/* Gold Accent Divider */}
             <div className="reveal-el" style={{
-              width: 50, height: 1.5, background: '#7a9a60', margin: '0 auto 20px', opacity: 0.8
+              width: 50, height: 1.5, background: '#b8864e', margin: '0 auto 20px', opacity: 0.8
             }} />
 
             {/* Message */}
             <p className="reveal-el" style={{
-              fontFamily: 'var(--font-body)', fontSize: '0.86rem', color: 'var(--berry-light)',
-              lineHeight: 1.7, marginBottom: 24, fontStyle: 'italic', padding: '0 6px'
+              fontFamily: 'var(--font-body)', fontSize: '0.86rem', color: '#2b1810',
+              lineHeight: 1.7, marginBottom: 24, fontStyle: 'italic', padding: '0 6px', fontWeight: 600
             }}>
-              "Selamat ulang tahun yang ke-21, James. Semoga setiap langkahmu senantiasa dipenuhi keberkahan, kesehatan, kedamaian, dan kelancaran di setiap perjalanan."
+              "happy birthday maaii beiibiiikuu tersayangg... cacaa beruntung bangett bisaa menjadi bagian perjalanan achell saat inii thatss makee im always happyyyy 🤍"
             </p>
 
             {/* Sign Off */}
             <div className="reveal-el" style={{ marginBottom: 10 }}>
-              <p style={{ fontSize: '0.72rem', color: '#4a6b34', marginBottom: 4, textTransform: 'uppercase', letterSpacing: 1.2, fontWeight: 700 }}>
-                With Warmest Regards & Best Wishes — Za 🍵✨
+              <p style={{ fontSize: '0.72rem', color: '#8b5a2b', marginBottom: 4, textTransform: 'uppercase', letterSpacing: 1.2, fontWeight: 700 }}>
+                With Warmest Love & Best Wishes — Caca 🤍✨
               </p>
-              <p style={{ fontFamily: 'var(--font-display)', fontSize: '1.7rem', color: '#1e40af' }}>
-                Happy 21st Birthday, James 🍵✨
+              <p style={{ fontFamily: 'var(--font-display)', fontSize: '1.7rem', color: '#4a2c1d' }}>
+                Happy 19th Birthday, Achel 🤎✨
               </p>
             </div>
-
           </div>
         </div>
 

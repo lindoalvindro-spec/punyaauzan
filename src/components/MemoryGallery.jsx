@@ -9,13 +9,24 @@ export default function MemoryGallery({ onNext }) {
   const containerRef = useRef(null);
 
   const exhibits = [
-    { src: '/james 1.jfif', tag: 'EXHIBIT #01', title: 'Handsome Radiance 🌟' },
-    { src: '/james 2.jfif', tag: 'EXHIBIT #02', title: 'Sweet Smile ✨' },
-    { src: '/james 3.jfif', tag: 'EXHIBIT #03', title: 'Cool & Joyful 🌸' },
-    { src: '/james 4.jfif', tag: 'EXHIBIT #04', title: 'Warm Atmosphere ☀️' },
-    { src: '/james 5.jfif', tag: 'EXHIBIT #05', title: 'Precious Moments 💎' },
-    { src: '/james 6.jfif', tag: 'EXHIBIT #06', title: 'Sweet Memories 💖' },
-    { src: '/james 7.jfif', tag: 'EXHIBIT #07', title: 'Favorite View 🌺' },
+    { src: '/acel 2.jpeg', tag: 'EXHIBIT #01', title: 'Sweet Achel ✨' },
+    { src: '/acel 3.jpeg', tag: 'EXHIBIT #02', title: 'Cute Smile 🤎' },
+    { src: '/acel 4.jpeg', tag: 'EXHIBIT #03', title: 'Lovely Moments 🌟' },
+    { src: '/acel 5.jpeg', tag: 'EXHIBIT #04', title: 'Precious Memories 🌸' },
+    { src: '/acel 6.jpeg', tag: 'EXHIBIT #05', title: 'Beauty in Simplicity 🤍' },
+    { src: '/acel 7.jpeg', tag: 'EXHIBIT #06', title: 'Warm Atmosphere ☀️' },
+    { src: '/acel 8.jpeg', tag: 'EXHIBIT #07', title: 'Charming View 🥐' },
+    { src: '/acel 9.jpeg', tag: 'EXHIBIT #08', title: 'Joyful Heart 🧸' },
+    { src: '/acel 10.jpeg', tag: 'EXHIBIT #09', title: 'Favorite Smile 💖' },
+    { src: '/acel 11.jpeg', tag: 'EXHIBIT #10', title: 'Golden Hour 🍂' },
+    { src: '/acel 12.jpeg', tag: 'EXHIBIT #11', title: 'Special Moment 💫' },
+    { src: '/acel 13.jpeg', tag: 'EXHIBIT #12', title: 'Adorable Look 🎀' },
+    { src: '/acel 14.jpeg', tag: 'EXHIBIT #13', title: 'Sweet Heart 💐' },
+    { src: '/acel 15.jpeg', tag: 'EXHIBIT #14', title: 'Radiant Glow 💎' },
+    { src: '/acel 16.jpeg', tag: 'EXHIBIT #15', title: 'Happy Vibe ✨' },
+    { src: '/acel 17.jpeg', tag: 'EXHIBIT #16', title: 'Pure Delight 🤎' },
+    { src: '/acel 18.jpeg', tag: 'EXHIBIT #17', title: 'Shining Bright 🌟' },
+    { src: '/acel 19.jpeg', tag: 'EXHIBIT #18', title: 'Love of My Life 🤍' },
   ];
 
   useEffect(() => {
@@ -97,26 +108,26 @@ export default function MemoryGallery({ onNext }) {
       <img src="/Untitled - July 29, 2026 at 22.02.49.png" alt="Decoration" style={{
         width: '100%', maxWidth: 280, maxHeight: 140, objectFit: 'contain', 
         marginBottom: 4, marginTop: -20, opacity: 0.95, pointerEvents: 'none',
-        filter: 'drop-shadow(0 4px 12px rgba(212,69,108,0.25))'
+        filter: 'drop-shadow(0 4px 12px rgba(139,90,43,0.3))'
       }} onError={(e) => e.target.style.display = 'none'} />
 
       {/* Museum Title */}
       <div className="gallery-header" style={{ textAlign: 'center', marginBottom: 24, width: '100%', maxWidth: 390, position: 'relative', zIndex: 2 }}>
         <div style={{
           display: 'inline-flex', alignItems: 'center', gap: 6,
-          padding: '5px 14px', borderRadius: 20, background: 'rgba(122,154,96,0.15)',
-          border: '1px solid rgba(122,154,96,0.35)', marginBottom: 10
+          padding: '5px 14px', borderRadius: 20, background: 'rgba(139,90,43,0.15)',
+          border: '1px solid rgba(139,90,43,0.35)', marginBottom: 10
         }}>
-          <Sparkles size={13} color="#4a6b34" />
-          <span style={{ fontSize: '0.72rem', fontWeight: 700, color: '#4a6b34', letterSpacing: 1.5, textTransform: 'uppercase' }}>
-            Galeri Foto & Kenangan 🍵
+          <Sparkles size={13} color="#8b5a2b" />
+          <span style={{ fontSize: '0.72rem', fontWeight: 700, color: '#4a2c1d', letterSpacing: 1.5, textTransform: 'uppercase' }}>
+            Galeri Foto & Kenangan 🤎
           </span>
         </div>
         <h1 style={{
-          fontFamily: 'var(--font-display)', fontSize: '2.2rem', color: '#1e40af',
+          fontFamily: 'var(--font-display)', fontSize: '2.2rem', color: '#4a2c1d',
           lineHeight: 1.15, marginBottom: 6, letterSpacing: '-0.5px'
         }}>
-          Galeri Foto James 🍵✨
+          Galeri Foto Achel 🤎✨
         </h1>
       </div>
 

@@ -63,7 +63,7 @@ export default function FlowerScreen({ onRestart }) {
     });
   }, []);
 
-  const petalEmojis = ['🍵', '🍃', '🌿', '💙', '✨', '🍵', '🌱'];
+  const petalEmojis = ['🤎', '🧸', '✨', '🥐', '🍂', '🤍', '🤎'];
 
   return (
     <div className="stage" ref={containerRef} style={{ position: 'relative', overflow: 'hidden', padding: '20px 14px' }}>
@@ -73,13 +73,13 @@ export default function FlowerScreen({ onRestart }) {
         position: 'absolute', inset: 0, zIndex: 0, pointerEvents: 'none',
         backgroundImage: 'url("/background%20bunga.jpg")',
         backgroundSize: 'cover', backgroundPosition: 'center',
-        filter: 'brightness(0.95) saturate(1.1)',
+        filter: 'brightness(0.85) sepia(0.3) saturate(1.2)',
         opacity: 0.85,
       }}>
-        {/* Soft Pink Tint Gradient Overlay */}
+        {/* Soft Brown Tint Gradient Overlay */}
         <div style={{
           position: 'absolute', inset: 0,
-          background: 'linear-gradient(180deg, rgba(255, 240, 245, 0.4) 0%, rgba(255, 225, 235, 0.6) 100%)',
+          background: 'linear-gradient(180deg, rgba(253, 251, 247, 0.5) 0%, rgba(238, 222, 209, 0.7) 100%)',
           backdropFilter: 'blur(2px)',
         }} />
       </div>
@@ -96,7 +96,7 @@ export default function FlowerScreen({ onRestart }) {
               top: '-5%',
               fontSize: '1.2rem',
               opacity: 0,
-              filter: 'drop-shadow(0 2px 6px rgba(200,59,100,0.3))',
+              filter: 'drop-shadow(0 2px 6px rgba(139,90,43,0.4))',
             }}
           >
             {emoji}
@@ -112,9 +112,9 @@ export default function FlowerScreen({ onRestart }) {
           padding: '6px 16px', borderRadius: 20, border: 'none',
           background: 'rgba(255, 255, 255, 0.88)',
           backdropFilter: 'blur(10px)',
-          color: 'var(--pink-deep)', fontFamily: 'var(--font-cute)',
+          color: 'var(--brown-mid)', fontFamily: 'var(--font-cute)',
           fontSize: '0.74rem', fontWeight: 700, cursor: 'pointer',
-          boxShadow: '0 4px 14px rgba(45,16,30,0.12)',
+          boxShadow: '0 4px 14px rgba(43,24,16,0.12)',
           display: 'inline-flex', alignItems: 'center', gap: 6,
           transition: 'all 0.25s ease',
         }}
@@ -128,11 +128,11 @@ export default function FlowerScreen({ onRestart }) {
         style={{
           position: 'relative', zIndex: 5,
           width: '100%', maxWidth: landscapeMode ? '100%' : '390px',
-          background: 'linear-gradient(150deg, rgba(255, 255, 255, 0.94) 0%, rgba(255, 240, 245, 0.92) 100%)',
+          background: 'linear-gradient(150deg, rgba(255, 255, 255, 0.94) 0%, rgba(253, 251, 247, 0.92) 100%)',
           backdropFilter: 'blur(20px)',
           borderRadius: 28, padding: landscapeMode ? '16px' : '22px 18px',
-          border: '1.5px solid rgba(212, 163, 89, 0.35)',
-          boxShadow: '0 20px 50px rgba(45, 16, 30, 0.16), inset 0 0 25px rgba(255, 255, 255, 0.9)',
+          border: '1.5px solid rgba(184, 134, 11, 0.35)',
+          boxShadow: '0 20px 50px rgba(43, 24, 16, 0.16), inset 0 0 25px rgba(255, 255, 255, 0.9)',
           transition: 'all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1)',
           transform: landscapeMode ? 'rotate(90deg) scale(0.92)' : 'none',
           margin: landscapeMode ? '40px 0' : '0 auto',
@@ -157,13 +157,13 @@ export default function FlowerScreen({ onRestart }) {
           >
             <img
               src="/bucket%20bunga%202%20no%20bg.png"
-              alt="Flowers for my Pretty Girl"
+              alt="Flowers for Achel"
               style={{
                 width: '100%',
                 maxWidth: landscapeMode ? '180px' : '220px',
                 height: 'auto',
                 objectFit: 'contain',
-                filter: 'drop-shadow(0 12px 28px rgba(200, 59, 100, 0.28))',
+                filter: 'drop-shadow(0 12px 28px rgba(139, 90, 43, 0.3))',
               }}
               onError={(e) => { e.target.src = '/bunga%20buket%202%20no%20bg.png'; }}
             />
@@ -183,7 +183,7 @@ export default function FlowerScreen({ onRestart }) {
               <div style={{
                 fontSize: '1.1rem',
                 fontFamily: 'var(--font-display)',
-                color: '#4a6b34',
+                color: '#8b5a2b',
                 fontStyle: 'italic',
                 lineHeight: 1.1,
               }}>
@@ -192,13 +192,13 @@ export default function FlowerScreen({ onRestart }) {
               <h2 style={{
                 fontFamily: 'var(--font-display)',
                 fontSize: landscapeMode ? '2.1rem' : '2.4rem',
-                color: '#1e40af',
+                color: '#4a2c1d',
                 lineHeight: 1.05,
                 margin: '2px 0 0 0',
                 letterSpacing: '-0.5px',
-                textShadow: '0 2px 10px rgba(59, 130, 246, 0.2)',
+                textShadow: '0 2px 10px rgba(139, 90, 43, 0.2)',
               }}>
-                James 🍵✨
+                Achel 🤎✨
               </h2>
             </div>
 
@@ -207,27 +207,27 @@ export default function FlowerScreen({ onRestart }) {
               background: 'rgba(255, 255, 255, 0.88)',
               borderRadius: 18,
               padding: '14px 16px',
-              border: '1px solid rgba(122, 154, 96, 0.3)',
-              boxShadow: '0 4px 16px rgba(15, 23, 42, 0.06)',
+              border: '1px solid rgba(139, 90, 43, 0.3)',
+              boxShadow: '0 4px 16px rgba(43, 24, 16, 0.06)',
               lineHeight: 1.7,
               fontSize: '0.84rem',
               color: 'var(--berry)',
               textAlign: 'left',
             }}>
-              <p style={{ marginBottom: 12, fontWeight: 500 }}>
-                Selamat ulang tahun yang ke-21, James. Semoga di usia yang baru ini, kamu senantiasa dikelilingi kebahagiaan, kedamaian, dan kehangatan. Terima kasih atas segala kebaikan dan inspirasi yang kamu hadirkan. 🍵✨
+              <p style={{ marginBottom: 12, fontWeight: 600 }}>
+                haappy birthday maaii beiibiiikuu tersayangg... cacaa beruntung bangett bisaa menjadi bagian perjalanan achell saat inii 🤍
               </p>
               
               <div style={{
-                borderTop: '1px dashed rgba(122, 154, 96, 0.35)',
+                borderTop: '1px dashed rgba(139, 90, 43, 0.35)',
                 paddingTop: 10,
                 marginTop: 10,
                 fontFamily: 'var(--font-display)',
                 fontSize: '1.15rem',
-                color: '#1e40af',
+                color: '#4a2c1d',
                 lineHeight: 1.35,
               }}>
-                Selamat Ulang Tahun Ke-21, James 🍵✨
+                Happy 19th Birthday Achel 🤎✨ — From Caca 🤍
               </div>
             </div>
 
