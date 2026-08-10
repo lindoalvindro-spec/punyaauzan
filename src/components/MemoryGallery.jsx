@@ -27,6 +27,10 @@ export default function MemoryGallery({ onNext }) {
     { src: '/acel 17.jpeg', tag: 'EXHIBIT #16', title: 'Pure Delight 🤎' },
     { src: '/acel 18.jpeg', tag: 'EXHIBIT #17', title: 'Shining Bright 🌟' },
     { src: '/acel 19.jpeg', tag: 'EXHIBIT #18', title: 'Love of My Life 🤍' },
+    { src: '/acel 20.jpeg', tag: 'EXHIBIT #19', title: 'Pure Joy ✨' },
+    { src: '/acel 21.jpeg', tag: 'EXHIBIT #20', title: 'Sweet Memory 🤎' },
+    { src: '/acel 22.jpeg', tag: 'EXHIBIT #21', title: 'Golden Smile 🌟' },
+    { src: '/acel 23.jpeg', tag: 'EXHIBIT #22', title: 'Forever & Always 🤍' },
   ];
 
   useEffect(() => {

@@ -113,9 +113,9 @@ export default function BirthdayWishCard({ onNext, onRestart }) {
                 boxShadow: '0 12px 32px rgba(139,90,43,0.3)',
                 position: 'relative', zIndex: 1
               }}>
-                <img src="/acel 10.jpeg" alt="Achel" style={{
+                <img src="/acel 8.jpeg" alt="Achel" style={{
                   width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center center'
-                }} onError={(e) => { e.target.src = '/acel 10.jpeg'; }} />
+                }} onError={(e) => { e.target.src = '/acel 8.jpeg'; }} />
               </div>
             </div>
 
