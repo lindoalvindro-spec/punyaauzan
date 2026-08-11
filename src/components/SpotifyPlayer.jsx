@@ -141,7 +141,7 @@ export default function SpotifyPlayer({ autoPlay = false }) {
       {/* Audio Element */}
       <audio
         ref={audioRef}
-        src="/Akad_spotdown.org.mp3"
+        src="/Nanti Kita Seperti Ini.mp3"
         preload="metadata"
         onTimeUpdate={handleTimeUpdate}
         onLoadedMetadata={handleLoadedMetadata}
@@ -180,7 +180,7 @@ export default function SpotifyPlayer({ autoPlay = false }) {
           }}>
             <img
               src="/auzan 2.jpeg"
-              alt="Akad - Payung Teduh"
+              alt="Nanti Kita Seperti Ini"
               style={{ width: '100%', height: '100%', objectFit: 'cover' }}
               onError={(e) => { e.target.src = '/auzan 2.jpeg'; }}
             />
@@ -200,13 +200,13 @@ export default function SpotifyPlayer({ autoPlay = false }) {
               fontSize: '0.78rem', fontWeight: 700, color: '#ffffff',
               lineHeight: 1.1, whiteSpace: 'nowrap'
             }}>
-              Akad
+              Nanti Kita Seperti Ini
             </div>
             <div style={{
               fontSize: '0.66rem', color: '#1DB954', fontWeight: 600,
               display: 'flex', alignItems: 'center', gap: 3, marginTop: 1
             }}>
-              {playing ? '🎵 Payung Teduh' : '▶ Tap for Player'}
+              {playing ? '🎵 Bernadya' : '▶ Tap for Player'}
             </div>
           </div>
 
@@ -274,7 +274,7 @@ export default function SpotifyPlayer({ autoPlay = false }) {
           }}>
             <img
               src="/auzan 2.jpeg"
-              alt="Akad - Payung Teduh"
+              alt="Nanti Kita Seperti Ini"
               style={{ width: '100%', height: '100%', objectFit: 'cover' }}
               onError={(e) => { e.target.src = '/auzan 2.jpeg'; }}
             />
@@ -300,13 +300,13 @@ export default function SpotifyPlayer({ autoPlay = false }) {
                   whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis',
                   letterSpacing: '-0.2px'
                 }}>
-                  Akad
+                  Nanti Kita Seperti Ini
                 </div>
                 <div style={{
                   fontSize: '0.74rem', color: '#b3b3b3', fontWeight: 500,
                   whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis', marginTop: 1
                 }}>
-                  Payung Teduh
+                  Bernadya
                 </div>
               </div>
 
