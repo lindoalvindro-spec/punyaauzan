@@ -179,10 +179,10 @@ export default function SpotifyPlayer({ autoPlay = false }) {
             border: '1.5px solid #1DB954',
           }}>
             <img
-              src="/acel 2.jpeg"
+              src="/auzan 2.jpeg"
               alt="Akad - Payung Teduh"
               style={{ width: '100%', height: '100%', objectFit: 'cover' }}
-              onError={(e) => { e.target.src = '/acel 2.jpeg'; }}
+              onError={(e) => { e.target.src = '/auzan 2.jpeg'; }}
             />
             {playing && (
               <div className="anim-spin" style={{
@@ -273,10 +273,10 @@ export default function SpotifyPlayer({ autoPlay = false }) {
             background: '#282828',
           }}>
             <img
-              src="/acel 2.jpeg"
+              src="/auzan 2.jpeg"
               alt="Akad - Payung Teduh"
               style={{ width: '100%', height: '100%', objectFit: 'cover' }}
-              onError={(e) => { e.target.src = '/acel 2.jpeg'; }}
+              onError={(e) => { e.target.src = '/auzan 2.jpeg'; }}
             />
             {playing && (
               <div style={{

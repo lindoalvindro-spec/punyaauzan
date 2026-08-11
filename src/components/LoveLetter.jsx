@@ -2,8 +2,8 @@ import React, { useState, useRef, useEffect } from 'react';
 import { Heart, ArrowRight, Sparkles, Quote } from 'lucide-react';
 import gsap from 'gsap';
 
-// ─── 💌 Tab 1: Surat Content ───
-function LetterTab() {
+// ─── 💌 Tab 1: Surat & Harapan Content ───
+function HarapanTab() {
   const containerRef = useRef(null);
   const itemsRef = useRef([]);
 
@@ -30,7 +30,7 @@ function LetterTab() {
       boxShadow: '0 12px 36px rgba(43,24,16,0.1), inset 0 0 25px rgba(255,255,255,0.9)',
       position: 'relative',
     }}>
-      {/* Tilted Polaroid Photo (acel 17.jpeg) */}
+      {/* Tilted Polaroid Photo (auzan 11.jpeg) */}
       <div ref={(el) => itemsRef.current.push(el)} style={{
         float: 'right', width: 98, height: 98, marginLeft: 14, marginBottom: 10,
         borderRadius: 18, overflow: 'hidden', border: '4px solid #ffffff',
@@ -42,8 +42,8 @@ function LetterTab() {
           width: 36, height: 12, background: 'rgba(184,134,11,0.4)',
           borderRadius: 2, backdropFilter: 'blur(4px)', zIndex: 10
         }} />
-        <img src="/acel 17.jpeg" alt="Achel" style={{ width: '100%', height: '100%', objectFit: 'cover' }}
-          onError={(e) => { e.target.src = '/acel 17.jpeg'; }} />
+        <img src="/auzan 11.jpeg" alt="Auzan" style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+          onError={(e) => { e.target.src = '/auzan 11.jpeg'; }} />
       </div>
 
       {/* Opening Badge Header */}
@@ -56,7 +56,7 @@ function LetterTab() {
         }}>
           <Sparkles size={13} color="#8b5a2b" />
           <span style={{ fontFamily: 'var(--font-cute)', fontSize: '0.8rem', fontWeight: 700, color: '#4a2c1d', letterSpacing: '0.5px' }}>
-            HAPPY BIRTHDAY ACHEL 🤎✨
+            HAPPY BIRTHDAY AUZAN 🤎✨
           </span>
         </div>
 
@@ -64,14 +64,45 @@ function LetterTab() {
           fontFamily: 'var(--font-display)', fontSize: '1.65rem', color: '#4a2c1d',
           lineHeight: 1.2, margin: '4px 0 10px 0'
         }}>
-          Dearest Achel,
+          Dearest Auzan,
         </h3>
       </div>
 
       {/* Main Letter Text */}
-      <p ref={(el) => itemsRef.current.push(el)} style={{ marginBottom: 14, fontWeight: 500, letterSpacing: '0.2px', color: '#2b1810' }}>
-        ciee cieee adaa yangg bdayyy niichhh sksnsnsnsnsnsjjsj,haappy birthday maaii beiibiiikuu tersayangg ,wahhh first time ngerayaain level up bebiii xixixiiixiiii sebagaii pacal achell xixixiii,sehatt selaluu yaaa sayangkuu cintakuu makasii yaa sayangg udaa ngebikin hari cacaa berwarnaa bahagiaaa senangg happyyy xixixixixiiii i likeee thattt cacaa beruntung bangett bisaa menjadi bagian perjalanan achell saat inii thatss makee im always happyyyy,semogaa dengann bertambahh naaa umurr achell membuat achell semakin baik,makin sayang amaa cacaa,makin cintaa xixixixii semogaa kitaa memilikii ribuan cara untuk saling cintaa yaa sayangkuu,i lovee uuu moreee n moreee n moreeee n moreee rachell azzahara salfetri🤍
+      <p ref={(el) => itemsRef.current.push(el)} style={{ marginBottom: 12, fontWeight: 500, letterSpacing: '0.2px', color: '#2b1810' }}>
+        Halo sayang,
       </p>
+      <p ref={(el) => itemsRef.current.push(el)} style={{ marginBottom: 12, fontWeight: 500, letterSpacing: '0.2px', color: '#2b1810' }}>
+        Sebelumnyaaa, terima kasih banyak sudah membersamai kehidupanku belakangan iniii.
+      </p>
+      <p ref={(el) => itemsRef.current.push(el)} style={{ marginBottom: 14, fontWeight: 500, letterSpacing: '0.2px', color: '#2b1810' }}>
+        Semogaa panjang umur untuk kamuu yang paling aku sayaangii,Lancar rezekinyaa dan dii permudah segala urusannya. 🤍
+      </p>
+
+      {/* Harapan Section */}
+      <div ref={(el) => itemsRef.current.push(el)} style={{
+        marginTop: 14, padding: '14px 16px', borderRadius: 18,
+        background: 'rgba(255,255,255,0.85)', border: '1px solid rgba(184,134,11,0.3)',
+      }}>
+        <h4 style={{ fontFamily: 'var(--font-display)', fontSize: '1.2rem', color: '#4a2c1d', marginBottom: 8 }}>
+          Harapan Aku Untuk Kamu 🌟
+        </h4>
+        <p style={{ marginBottom: 10, fontSize: '0.84rem', color: '#2b1810', lineHeight: 1.6, fontWeight: 600 }}>
+          Untuk harapan aku ke kamu, semoga di tahun ini, di ulang tahun kamu yang ke 17, kamu semakin lancar rezekinya, sehat badannya, sukses karirnya.
+        </p>
+        <p style={{ marginBottom: 10, fontSize: '0.84rem', color: '#2b1810', lineHeight: 1.6, fontWeight: 600 }}>
+          Semoga setiap langkah yang kamu jalani selalu mendapat berkah dan kebahagiaan yaa sayaang..
+        </p>
+        <p style={{ marginBottom: 10, fontSize: '0.84rem', color: '#2b1810', lineHeight: 1.6, fontWeight: 600 }}>
+          Selamat bertambah usia sayang.. Semoga di umur 17 inii kamu selaluuu di sayang orang se keliling kamu.. di berikan pertemanan serta pasangan dan keluarga yang baik..
+        </p>
+        <p style={{ marginBottom: 10, fontSize: '0.84rem', color: '#2b1810', lineHeight: 1.6, fontWeight: 600 }}>
+          Aku berdoa semoga usaha kamu tidak di persulit sama Allah swt, Aku minta kamu selalu di berikan kebahagiaan dan ke sukses an tanpa harus air mata ssayaang 🥺
+        </p>
+        <p style={{ fontSize: '0.84rem', color: '#2b1810', lineHeight: 1.6, fontWeight: 600 }}>
+          Tetaplah jadi auzan yang aku kenal sayang.. udah banyakkkk bangeett kebaikan yang kamu laku in buat aku.. Sekarang adalah bagian aku membahagiakan kamu sayang... 🤍
+        </p>
+      </div>
 
       {/* Quote Highlight Box */}
       <div ref={(el) => itemsRef.current.push(el)} style={{
@@ -94,7 +125,7 @@ function LetterTab() {
             lineHeight: 1.75,
             fontWeight: 600,
           }}>
-            "semogaa kitaa memilikii ribuan cara untuk saling cintaa yaa sayangkuu, i lovee uuu moreee n moreee n moreeee n moreee rachell azzahara salfetri🤍"
+            "Tetaplah jadi auzan yang aku kenal sayang.. Sekarang adalah bagian aku membahagiakan kamu sayang..." 🤍✨
           </p>
         </div>
       </div>
@@ -111,14 +142,14 @@ function LetterTab() {
           fontFamily: 'var(--font-display)', fontSize: '1.35rem', color: '#4a2c1d',
           lineHeight: 1.35, margin: 0, fontWeight: 700
         }}>
-          Happy Birthday Rachell Azzahara Salfetri 🤍✨
+          Happy 17th Birthday Auzan 🤍✨
         </p>
       </div>
     </div>
   );
 }
 
-// ─── ✨ Tab 2: Impian & Harapan Content ───
+// ─── ✨ Tab 2: Impian Content ───
 function ImpianTab() {
   const containerRef = useRef(null);
   const itemsRef = useRef([]);
@@ -137,14 +168,26 @@ function ImpianTab() {
   }, []);
 
   const dreams = [
-    { icon: '✨', title: 'Impian 01', text: 'semogaa citaa citaa achell terwujudd yaa sayangkuu aaminn' },
-    { icon: '🌟', title: 'Impian 02', text: 'semogaa harii harii achell dikelikingii pipell pipell baaikk aaminnn' },
-    { icon: '💪🏻', title: 'Impian 03', text: 'semogaaa achell diberikan kesehatan kekuatannn aaaminnn' },
-    { icon: '💖', title: 'Impian 04', text: 'semogaa achell selalu mencintaii cacaa aaminnn sjjsjsjsnsjsjsjjsjs' },
-    { icon: '🌱', title: 'Impian 05', text: 'semogaa achell menjadii pribadii yang makinn baikk aaaminnn' },
-    { icon: '🎓', title: 'Impian 06', text: 'terwujudd nyaa mamaapapaenjinerr aaaminnn' },
-    { icon: '🥰', title: 'Impian 07', text: 'acheell bahagiaa selaluu aaaminnn' },
-    { icon: '🤍', title: 'Impian 08', text: 'involve me in every episode of your story, beiibiii i loveee uuu soo muchh sayaangggg🤍🤍' },
+    {
+      icon: '✨',
+      title: 'Impian 01',
+      text: 'Untuk impian kuu, pengennya kita semoga terus bersama-sama dalam susah maupun senanggg, dalam apapun itu keadaannyaa lah pokoknyaa.'
+    },
+    {
+      icon: '🌟',
+      title: 'Impian 02',
+      text: 'Dan aku berharap jugaa, semoga kita berdua selalu mengerti akan kekurangan masing-masing yang kita punyaa, dan saling melengkapi juga, pastinyaaa.'
+    },
+    {
+      icon: '💖',
+      title: 'Impian 03',
+      text: 'Aku juga pengennn, suatu saat akan ada "Zanira" yang akan membersamai kehidupan kita berikutnyaaa, walaupun perjalanan kita masih panjang bangeettt tapi percayalah cuma kamu yang aku mauu sampai akhirr nantiii pokoknya kita harus selaluuu bersamaaaa.'
+    },
+    {
+      icon: '🥺',
+      title: 'Impian 04',
+      text: 'Dannnn semoga kita berdua jugaa adalah pasangan yang sama-sama takut kehilangan. 🥺🥺'
+    },
   ];
 
   return (
@@ -160,7 +203,7 @@ function ImpianTab() {
         <h4 style={{
           fontFamily: 'var(--font-display)', fontSize: '1.4rem', color: '#4a2c1d',
           lineHeight: 1.2
-        }}>Harapan & Impian 🤎</h4>
+        }}>Impian Kita 🤎</h4>
       </div>
 
       {dreams.map((item, i) => (
@@ -202,8 +245,8 @@ function ImpianTab() {
   );
 }
 
-// ─── 🎁 Tab 3: Doa & Pesan Birthday Wishes ───
-function WishesTab() {
+// ─── 🤲🏻 Tab 3: Doa Content ───
+function DoaTab() {
   const containerRef = useRef(null);
   const itemsRef = useRef([]);
 
@@ -220,11 +263,12 @@ function WishesTab() {
     );
   }, []);
 
-  const wishes = [
-    'semogaa cacaa masii menjadii partner perjalanan hidup achell terusss',
-    'semogaa hubungann kitaa makinn eratt n tidaak adaa yang bisaa menjauhkan kita selain jarak sjsbsbsbnsjd',
-    'semogaa achell selaluu bahagiaa saat bersamaa cacaaa',
-    'semogaa achell mencintaii cacaa selamaa lamaa lamaaa lamaa laamaanyaaa aaaminnn i wsihh zksjsjnsjsjsjsjs'
+  const doaPoints = [
+    'Kamu selalu dikelilingi orang baik.',
+    'Selalu bertemu dengan rezeki yang baik.',
+    'Menjadi pribadi yang taat kepada Allah.',
+    'Menjadi anak kebanggaan mama papa.',
+    'Dan masih banyak doa yang aku rahasiakan dengan Allah.'
   ];
 
   return (
@@ -233,19 +277,34 @@ function WishesTab() {
       padding: '22px 18px', borderRadius: 20,
       border: '1.5px solid rgba(184,134,11,0.3)',
       boxShadow: '0 8px 32px rgba(43,24,16,0.08), inset 0 0 20px rgba(255,255,255,0.7)',
+      maxHeight: '52vh', overflowY: 'auto',
     }}>
-      <div style={{ textAlign: 'center', marginBottom: 18 }}>
+      <div style={{ textAlign: 'center', marginBottom: 14 }}>
         <Sparkles size={20} color="#8b5a2b" style={{ marginBottom: 6 }} />
         <h4 style={{
           fontFamily: 'var(--font-display)', fontSize: '1.4rem', color: '#4a2c1d',
           lineHeight: 1.2
-        }}>Doa Tulus Untuk Achel 🤲🏻🤍</h4>
+        }}>Doa Rahasia Untuk Auzan 🤲🏻🤍</h4>
       </div>
 
-      <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
-        {wishes.map((item, i) => (
+      <div ref={(el) => itemsRef.current.push(el)} style={{
+        background: 'rgba(255,255,255,0.85)', padding: '14px', borderRadius: 16,
+        border: '1px solid rgba(139,90,43,0.2)', marginBottom: 14,
+        lineHeight: 1.6, fontSize: '0.84rem', color: '#2b1810', fontWeight: 600
+      }}>
+        <p style={{ marginBottom: 8 }}>
+          Untuk doa ku ke kamu... Biar Allah aja ya yang tauu? 😢🫶🏻
+        </p>
+        <p style={{ marginBottom: 8 }}>
+          Bukan aku gak mau kasih tau kamu, tapi ini rahasia aku sama Allah. Nanti pun kalau ada suatu keberhasilan, mungkin itu doa ku atau doa orang tua mu yang terkabul..
+        </p>
+        <p style={{ fontWeight: 700, color: '#8b5a2b', marginTop: 10 }}>Semogaa... ✨</p>
+      </div>
+
+      <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+        {doaPoints.map((item, i) => (
           <div key={i} ref={(el) => itemsRef.current.push(el)} style={{
-            display: 'flex', gap: 12, alignItems: 'flex-start',
+            display: 'flex', gap: 12, alignItems: 'center',
             padding: '12px 14px', background: '#fff', borderRadius: 14,
             boxShadow: '0 2px 10px rgba(0,0,0,0.04)',
             border: '1px solid rgba(139,90,43,0.25)'
@@ -255,9 +314,8 @@ function WishesTab() {
               background: 'linear-gradient(135deg, #6e3f19, #b8864e)',
               color: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center',
               fontSize: '0.75rem', fontWeight: 700, fontFamily: 'var(--font-display)',
-              marginTop: 1
             }}>{i + 1}</div>
-            <p style={{ fontSize: '0.82rem', color: '#2b1810', lineHeight: 1.55, flex: 1, fontWeight: 600 }}>
+            <p style={{ fontSize: '0.82rem', color: '#2b1810', lineHeight: 1.5, flex: 1, fontWeight: 600 }}>
               {item}
             </p>
           </div>
@@ -301,9 +359,9 @@ export default function LoveLetter({ onNext }) {
   };
 
   const tabs = [
-    { id: 'letter', label: '💌 Surat' },
+    { id: 'letter', label: '💌 Harapan' },
     { id: 'reasons', label: '🌿 Impian' },
-    { id: 'wishes', label: '✨ Doa' },
+    { id: 'wishes', label: '🤲🏻 Doa' },
   ];
 
   return (
@@ -341,7 +399,7 @@ export default function LoveLetter({ onNext }) {
           }}>Surat Ulang Tahun</h2>
           <p style={{
             fontFamily: 'var(--font-cute)', fontSize: '0.84rem', color: '#8b5a2b', fontWeight: 600,
-          }}>Untuk Achel 🤎✨</p>
+          }}>Untuk Auzan 🤎✨</p>
 
           <div style={{
             marginTop: 24, fontSize: '0.75rem', fontWeight: 700,
@@ -367,10 +425,10 @@ export default function LoveLetter({ onNext }) {
             <h1 style={{
               fontFamily: 'var(--font-display)', fontSize: '1.85rem', color: '#4a2c1d',
               lineHeight: 1.15, marginBottom: 4,
-            }}>Happy Birthday, Achel! 🎂✨</h1>
+            }}>Happy Birthday, Auzan! 🎂✨</h1>
             <p style={{
               fontFamily: 'var(--font-cute)', fontSize: '0.78rem', color: '#8b5a2b', fontWeight: 600,
-            }}>Pesan hangat dan doa terbaik dari Caca 🤎✨</p>
+            }}>Pesan hangat, impian & doa terbaik 🤎✨</p>
           </div>
 
           {/* Navigation */}
@@ -389,9 +447,9 @@ export default function LoveLetter({ onNext }) {
             ))}
           </div>
 
-          {tab === 'letter' && <LetterTab />}
+          {tab === 'letter' && <HarapanTab />}
           {tab === 'reasons' && <ImpianTab />}
-          {tab === 'wishes' && <WishesTab />}
+          {tab === 'wishes' && <DoaTab />}
 
           {/* CTA Button */}
           <button className="btn-primary" onClick={onNext} style={{ width: '100%', marginTop: 20 }}>

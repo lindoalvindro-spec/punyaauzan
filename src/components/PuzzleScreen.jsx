@@ -155,7 +155,7 @@ export default function PuzzleScreen({ onComplete }) {
                   <div style={{
                     width: '300%', height: '300%', position: 'absolute', 
                     top: `${-srcRow * 100}%`, left: `${-srcCol * 100}%`,
-                    backgroundImage: 'url("/acel 1.jpeg")', backgroundSize: 'cover',
+                    backgroundImage: 'url("/auzan 1.jpeg")', backgroundSize: 'cover',
                     backgroundPosition: 'center',
                   }} />
                 )}
@@ -185,7 +185,7 @@ export default function PuzzleScreen({ onComplete }) {
                 width: '85%', aspectRatio: '1', borderRadius: 16, overflow: 'hidden',
                 boxShadow: '0 12px 32px rgba(139,90,43,0.35)', marginBottom: 16
               }}>
-                <img src="/acel 1.jpeg" alt="Preview" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+                <img src="/auzan 1.jpeg" alt="Preview" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
               </div>
               <span style={{ 
                 color: 'var(--pink-deep)', fontSize: '0.75rem', fontWeight: 700,

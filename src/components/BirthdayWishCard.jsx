@@ -113,9 +113,9 @@ export default function BirthdayWishCard({ onNext, onRestart }) {
                 boxShadow: '0 12px 32px rgba(139,90,43,0.3)',
                 position: 'relative', zIndex: 1
               }}>
-                <img src="/acel 8.jpeg" alt="Achel" style={{
+                <img src="/auzan 8.jpeg" alt="Auzan" style={{
                   width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center center'
-                }} onError={(e) => { e.target.src = '/acel 8.jpeg'; }} />
+                }} onError={(e) => { e.target.src = '/auzan 8.jpeg'; }} />
               </div>
             </div>
 
@@ -132,7 +132,7 @@ export default function BirthdayWishCard({ onNext, onRestart }) {
                 fontFamily: 'var(--font-display)', fontSize: '2.5rem', color: '#4a2c1d',
                 lineHeight: 1, margin: 0
               }}>
-                Achel 🤎✨
+                Auzan 🤎✨
               </h1>
             </div>
 
@@ -142,20 +142,28 @@ export default function BirthdayWishCard({ onNext, onRestart }) {
             }} />
 
             {/* Message */}
-            <p className="reveal-el" style={{
-              fontFamily: 'var(--font-body)', fontSize: '0.86rem', color: '#2b1810',
-              lineHeight: 1.7, marginBottom: 24, fontStyle: 'italic', padding: '0 6px', fontWeight: 600
+            <div className="reveal-el" style={{
+              fontFamily: 'var(--font-body)', fontSize: '0.84rem', color: '#2b1810',
+              lineHeight: 1.7, marginBottom: 20, fontStyle: 'italic', padding: '14px 16px', fontWeight: 600,
+              background: 'rgba(255, 255, 255, 0.75)', borderRadius: 16, border: '1px solid rgba(184, 134, 11, 0.3)',
+              textAlign: 'left', maxHeight: '220px', overflowY: 'auto',
+              boxShadow: 'inset 0 2px 6px rgba(0,0,0,0.03)'
             }}>
-              "happy birthday maaii beiibiiikuu tersayangg... cacaa beruntung bangett bisaa menjadi bagian perjalanan achell saat inii thatss makee im always happyyyy 🤍"
-            </p>
+              <p style={{ marginBottom: 12 }}>
+                "Sayaang... aku sayang banget sama kamu, mungkin lebih dari yang aku bisa ungkapin. Aku ga akan ninggalin kamu, dalam keadaan apapun. Aku tau aku ga sempurna, tapi aku selalu berusaha buat jadi yang paling kamu andalkan. Kalau kamu capek, butuh tempat cerita, atau butuh di dengar, aku selalu ada di sini. Buat aku kamu itu rumah, tempat dimana hati aku ini selalu ingin pulang, apapun yang terjadi aku mau kita selalu berjuang bareng barengg, sampai semua baik baik aja, i love you so much, and im thankful every day that you're mine🤎"
+              </p>
+              <p style={{ margin: 0 }}>
+                "Kadang aku emang gak cukup peka sampe tanpa sadar aku melukaimu atau bikin kamu kecewa. Aku tahu aku belum sempurna, tapi percayalah rasa sayangku ke kamu selalu tulus. Jika aku salah tolong tegur aku yaa. Jika aku keliru tolong tuntun aku dengan sabar. Aku pengen belajar mencintaimu dengan cara yang lebih baik.. tumbuh menjadi seseorang yang kamu butuhkan.. dan memperbaiki diri sedikit demi sedikit. Jadi tolong, jangan pergi. Tetep di sini temani aku ya?, dan biarkan aku berusaha buat kamu." 🤍✨
+              </p>
+            </div>
 
             {/* Sign Off */}
             <div className="reveal-el" style={{ marginBottom: 10 }}>
               <p style={{ fontSize: '0.72rem', color: '#8b5a2b', marginBottom: 4, textTransform: 'uppercase', letterSpacing: 1.2, fontWeight: 700 }}>
-                With Warmest Love & Best Wishes — Caca 🤍✨
+                With Warmest Love & Best Wishes 🤍✨
               </p>
               <p style={{ fontFamily: 'var(--font-display)', fontSize: '1.7rem', color: '#4a2c1d' }}>
-                Happy 19th Birthday, Achel 🤎✨
+                Happy 17th Birthday, Auzan 🤎✨
               </p>
             </div>
           </div>

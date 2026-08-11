@@ -179,7 +179,7 @@ export default function BirthdayCake({ onShowGallery }) {
             <h2 style={{
               fontFamily: 'var(--font-display)', fontSize: '2rem', color: 'var(--berry)',
               lineHeight: 1.15, marginBottom: 4
-            }}>Make a Wish, Achel 🤎✨</h2>
+            }}>Make a Wish, Auzan 🤎✨</h2>
             <Sparkles size={18} color="#8b5a2b" />
           </div>
           <p style={{
@@ -288,7 +288,7 @@ export default function BirthdayCake({ onShowGallery }) {
                 fontFamily: 'var(--font-display)', fontSize: '1.35rem', color: '#4a2c1d',
                 fontWeight: 700, letterSpacing: '0.5px', margin: 0, lineHeight: 1.1
               }}>
-                Happy Birthday Achel! 🤎✨
+                Happy Birthday Auzan! 🤎✨
               </span>
             </div>
           </div>

@@ -157,7 +157,7 @@ export default function FlowerScreen({ onRestart }) {
           >
             <img
               src="/bucket%20bunga%202%20no%20bg.png"
-              alt="Flowers for Achel"
+              alt="Flowers for Auzan"
               style={{
                 width: '100%',
                 maxWidth: landscapeMode ? '180px' : '220px',
@@ -198,7 +198,7 @@ export default function FlowerScreen({ onRestart }) {
                 letterSpacing: '-0.5px',
                 textShadow: '0 2px 10px rgba(139, 90, 43, 0.2)',
               }}>
-                Achel 🤎✨
+                Auzan 🤎✨
               </h2>
             </div>
 
@@ -215,7 +215,7 @@ export default function FlowerScreen({ onRestart }) {
               textAlign: 'left',
             }}>
               <p style={{ marginBottom: 12, fontWeight: 600 }}>
-                haappy birthday maaii beiibiiikuu tersayangg... cacaa beruntung bangett bisaa menjadi bagian perjalanan achell saat inii 🤍
+                Selamat bertambah usia sayang.. Semoga di umur 17 inii kamu selaluuu di sayang orang se keliling kamu 🤍
               </p>
               
               <div style={{
@@ -227,7 +227,7 @@ export default function FlowerScreen({ onRestart }) {
                 color: '#4a2c1d',
                 lineHeight: 1.35,
               }}>
-                Happy 19th Birthday Achel 🤎✨ — From Caca 🤍
+                Happy 17th Birthday Auzan 🤎✨
               </div>
             </div>
 

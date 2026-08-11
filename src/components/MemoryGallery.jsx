@@ -9,28 +9,17 @@ export default function MemoryGallery({ onNext }) {
   const containerRef = useRef(null);
 
   const exhibits = [
-    { src: '/acel 2.jpeg', tag: 'EXHIBIT #01', title: 'Sweet Achel ✨' },
-    { src: '/acel 3.jpeg', tag: 'EXHIBIT #02', title: 'Cute Smile 🤎' },
-    { src: '/acel 4.jpeg', tag: 'EXHIBIT #03', title: 'Lovely Moments 🌟' },
-    { src: '/acel 5.jpeg', tag: 'EXHIBIT #04', title: 'Precious Memories 🌸' },
-    { src: '/acel 6.jpeg', tag: 'EXHIBIT #05', title: 'Beauty in Simplicity 🤍' },
-    { src: '/acel 7.jpeg', tag: 'EXHIBIT #06', title: 'Warm Atmosphere ☀️' },
-    { src: '/acel 8.jpeg', tag: 'EXHIBIT #07', title: 'Charming View 🥐' },
-    { src: '/acel 9.jpeg', tag: 'EXHIBIT #08', title: 'Joyful Heart 🧸' },
-    { src: '/acel 10.jpeg', tag: 'EXHIBIT #09', title: 'Favorite Smile 💖' },
-    { src: '/acel 11.jpeg', tag: 'EXHIBIT #10', title: 'Golden Hour 🍂' },
-    { src: '/acel 12.jpeg', tag: 'EXHIBIT #11', title: 'Special Moment 💫' },
-    { src: '/acel 13.jpeg', tag: 'EXHIBIT #12', title: 'Adorable Look 🎀' },
-    { src: '/acel 14.jpeg', tag: 'EXHIBIT #13', title: 'Sweet Heart 💐' },
-    { src: '/acel 15.jpeg', tag: 'EXHIBIT #14', title: 'Radiant Glow 💎' },
-    { src: '/acel 16.jpeg', tag: 'EXHIBIT #15', title: 'Happy Vibe ✨' },
-    { src: '/acel 17.jpeg', tag: 'EXHIBIT #16', title: 'Pure Delight 🤎' },
-    { src: '/acel 18.jpeg', tag: 'EXHIBIT #17', title: 'Shining Bright 🌟' },
-    { src: '/acel 19.jpeg', tag: 'EXHIBIT #18', title: 'Love of My Life 🤍' },
-    { src: '/acel 20.jpeg', tag: 'EXHIBIT #19', title: 'Pure Joy ✨' },
-    { src: '/acel 21.jpeg', tag: 'EXHIBIT #20', title: 'Sweet Memory 🤎' },
-    { src: '/acel 22.jpeg', tag: 'EXHIBIT #21', title: 'Golden Smile 🌟' },
-    { src: '/acel 23.jpeg', tag: 'EXHIBIT #22', title: 'Forever & Always 🤍' },
+    { src: '/auzan 1.jpeg', tag: 'EXHIBIT #01', title: 'Auzan Moment ✨' },
+    { src: '/auzan 2.jpeg', tag: 'EXHIBIT #02', title: 'Sweet Smile 🤎' },
+    { src: '/auzan 3.jpeg', tag: 'EXHIBIT #03', title: 'Lovely Memory 🌟' },
+    { src: '/auzan 4.jpeg', tag: 'EXHIBIT #04', title: 'Precious Moments 🌸' },
+    { src: '/auzan 5.jpeg', tag: 'EXHIBIT #05', title: 'Warm Atmosphere ☀️' },
+    { src: '/auzan 6.jpeg', tag: 'EXHIBIT #06', title: 'Charming View 🥐' },
+    { src: '/auzan 7.jpeg', tag: 'EXHIBIT #07', title: 'Joyful Heart 🧸' },
+    { src: '/auzan 8.jpeg', tag: 'EXHIBIT #08', title: 'Special Moments 💖' },
+    { src: '/auzan 9.jpeg', tag: 'EXHIBIT #09', title: 'Golden Hour 🍂' },
+    { src: '/auzan 10.jpeg', tag: 'EXHIBIT #10', title: 'Shining Bright 💫' },
+    { src: '/auzan 11.jpeg', tag: 'EXHIBIT #11', title: 'Forever & Always 🤍' },
   ];
 
   useEffect(() => {
@@ -131,7 +120,7 @@ export default function MemoryGallery({ onNext }) {
           fontFamily: 'var(--font-display)', fontSize: '2.2rem', color: '#4a2c1d',
           lineHeight: 1.15, marginBottom: 6, letterSpacing: '-0.5px'
         }}>
-          Galeri Foto Achel 🤎✨
+          Galeri Foto Auzan 🤎✨
         </h1>
       </div>
 
